@@ -1,0 +1,561 @@
+who is ms.dhoni?=He is the former Indian cricket team captain and one of the best finishers and wicket-keepers in cricket history.
+who is virat kohli?=He is an Indian international cricketer and former captain, known as one of the best batsmen in the world.
+who is narendra modi?=He is the Prime Minister of India.
+who is abdul kalam?=Dr. APJ Abdul Kalam was the 11th President of India and a renowned scientist.
+who is sachin tendulkar?=Sachin Tendulkar is a legendary Indian cricketer, known as the God of Cricket.
+who is ab de villiers?=AB de Villiers is a former South African cricketer, known for his versatility and aggressive batting.
+who is roger federer?=He is a Swiss professional tennis player, regarded as one of the greatest of all time.
+who is michael jordan?=He is a retired American basketball player, considered one of the greatest basketball players ever.
+who is steve jobs?=Steve Jobs was the co-founder of Apple and a pioneer in personal computing.
+who is bill gates?=Bill Gates is a co-founder of Microsoft and a philanthropist.
+who is mark zuckerberg?=Mark Zuckerberg is the co-founder and CEO of Facebook.
+who is alan turing?=Alan Turing was a mathematician and computer scientist who developed the concept of modern computing.
+who is nikola tesla?=Nikola Tesla was an inventor and engineer known for AC electricity.
+who is thomas edison?=Thomas Edison was an inventor best known for the light bulb.
+who is marie curie?=Marie Curie was a scientist who discovered radium and polonium and researched radioactivity.
+who discovered america?=Christopher Columbus is credited with discovering America in 1492.
+who invented the printing press?=Johannes Gutenberg invented the printing press.
+who invented the telephone?=Alexander Graham Bell invented the telephone.
+who invented the airplane?=The Wright brothers invented the first successful airplane.
+largest ocean?=The Pacific Ocean is the largest ocean on Earth.
+which is the highest mountain?=Mount Everest is the highest mountain in the world.
+what is the longest river?=The Nile River is the longest river in the world.
+what is the largest country?=Russia is the largest country by land area.
+what is the smallest country?=Vatican City is the smallest country in the world.
+largest desert?=The Sahara Desert is the largest hot desert in the world.
+largest planet?=Jupiter is the largest planet in our solar system.
+smallest planet?=Mercury is the smallest planet in our solar system.
+what is earth?=Earth is the third planet from the Sun and our home planet.
+what is sun?=The Sun is the star at the center of the solar system.
+what is moon?=The Moon is the Earth's natural satellite.
+what is gravity?=Gravity is the force that attracts objects toward the center of the Earth.
+what is photosynthesis?=Photosynthesis is the process by which plants make food using sunlight, water, and carbon dioxide.
+what is electricity?=Electricity is the flow of electric charge through a conductor.
+what is magnetism?=Magnetism is a physical phenomenon produced by the motion of electric charge.
+what is atom?=An atom is the smallest unit of matter that retains the properties of an element.
+what is molecule?=A molecule is a group of atoms bonded together.
+what is cell?=A cell is the basic structural and functional unit of all living organisms.
+what is dna?=DNA is the molecule that carries genetic information in living organisms.
+what is physics?=Physics is the study of matter, energy, and the interaction between them.
+what is chemistry?=Chemistry is the study of substances and their reactions.
+what is biology?=Biology is the study of living organisms and life processes.
+what is zoology?=Zoology is the study of animals.
+what is botany?=Botany is the study of plants.
+what is geology?=Geology is the study of the Earth, rocks, and minerals.
+what is meteorology?=Meteorology is the study of weather and climate.
+who is albert einstein?=He was a German-born theoretical physicist who developed the theory of relativity.
+who is isaac newton?=He was an English mathematician, physicist, and astronomer, known for the laws of motion.
+who discovered penicillin?=Alexander Fleming discovered penicillin in 1928.
+who discovered radioactivity?=Henri Becquerel discovered radioactivity.
+who discovered electricity?=Benjamin Franklin discovered that lightning is electrical in nature.
+what is energy?=Energy is the capacity to do work or produce change.
+what is kinetic energy?=Kinetic energy is the energy of motion.
+what is potential energy?=Potential energy is stored energy due to position.
+what is work in physics?=Work is done when a force moves an object over a distance.
+what is power in physics?=Power is the rate at which work is done.
+what is speed?=Speed is the distance covered per unit time.
+what is velocity?=Velocity is speed in a specific direction.
+what is acceleration?=Acceleration is the rate of change of velocity.
+what is force?=Force is any interaction that changes the motion of an object.
+what is newton's first law?=An object remains at rest or in motion unless acted upon by an external force.
+what is newton's second law?=Force equals mass multiplied by acceleration (F=ma).
+what is newton's third law?=For every action, there is an equal and opposite reaction.
+what is light?=Light is a form of electromagnetic radiation visible to the human eye.
+what is sound?=Sound is a vibration that travels through a medium like air or water.
+what is wave?=A wave is a disturbance that transfers energy from one place to another.
+what is temperature?=Temperature measures how hot or cold something is.
+what is heat?=Heat is energy transferred due to temperature difference.
+what is pressure?=Pressure is the force applied per unit area.
+what is density?=Density is mass per unit volume.
+what is work?=Work is applying force over a distance.
+what is machine?=A machine is a device that helps perform work more efficiently.
+what is computer?=A computer is an electronic device for storing and processing data.
+what is software?=Software is a set of instructions that tells a computer how to perform tasks.
+what is hardware?=Hardware refers to the physical components of a computer.
+what is programming?=Programming is writing instructions for a computer to perform tasks.
+what is programming language?=A programming language is a formal language used to write programs.
+what is python?=Python is a high-level programming language known for simplicity and readability.
+what is java?=Java is a high-level object-oriented programming language.
+what is c?=C is a general-purpose programming language developed in the 1970s.
+what is c++?=C++ is an extension of C programming language with object-oriented features.
+what is javascript?=JavaScript is a programming language used to make web pages interactive.
+what is html?=HTML is a markup language used to create web pages.
+what is css?=CSS is a style sheet language used to design HTML pages.
+what is database?=A database is a structured collection of data stored electronically.
+what is sql?=SQL is a language used to manage and manipulate databases.
+what is git?=Git is a version control system for tracking code changes.
+what is github?=GitHub is a platform for hosting Git repositories and collaborating on projects.
+what is ai?=AI stands for Artificial Intelligence, enabling machines to think and learn like humans.
+what is ml?=ML stands for Machine Learning, a subset of AI focused on learning from data.
+what is dl?=DL stands for Deep Learning, a subset of ML using neural networks.
+what is nlp?=NLP stands for Natural Language Processing, a field in AI focused on understanding language.
+what is cloud computing?=Cloud computing is delivering computing services over the internet.
+what is iot?=IoT stands for Internet of Things, connecting devices and sensors to the internet.
+what is blockchain?=Blockchain is a distributed ledger technology used for secure transactions.
+what is cryptocurrency?=Cryptocurrency is digital money using blockchain technology.
+what is bitcoin?=Bitcoin is a decentralized cryptocurrency created in 2009.
+what is ethereum?=Ethereum is a decentralized platform that enables smart contracts.
+what is robotics?=Robotics is the branch of technology that deals with robots.
+what is virtual reality?=VR is a simulated experience that can be similar to or completely different from the real world.
+what is augmented reality?=AR is an interactive experience where real-world elements are enhanced by computer-generated input.
+what is 1+1?=1+1 equals 2.
+what is 2*3?=2 multiplied by 3 equals 6.
+what is square of 5?=The square of 5 is 25.
+what is sqrt of 64?=The square root of 64 is 8.
+what is 3+7?=3+7 equals 10.
+what is 10-4?=10 minus 4 equals 6.
+what is 8*6?=8 multiplied by 6 equals 48.
+what is 12/4?=12 divided by 4 equals 3.
+what is modulo?=Modulo gives the remainder of a division operation.
+what is factorial?=Factorial of n is the product of all positive integers up to n.
+what is fibonacci sequence?=Fibonacci sequence is a series where each number is the sum of the two preceding numbers.
+what is prime number?=A prime number is a number greater than 1 that has no positive divisors other than 1 and itself.
+what is even number?=An even number is divisible by 2.
+what is odd number?=An odd number is not divisible by 2.
+what is binary number?=A binary number uses base 2, consisting of only 0 and 1.
+what is decimal number?=A decimal number uses base 10.
+what is hexadecimal number?=A hexadecimal number uses base 16, digits 0-9 and letters A-F.
+what is octal number?=An octal number uses base 8.
+what is algorithm?=An algorithm is a step-by-step procedure to solve a problem.
+what is data structure?=A data structure is a way to organize and store data for efficient access.
+what is array?=An array is a collection of elements of the same type.
+what is stack?=A stack is a data structure following LIFO (Last In First Out).
+what is queue?=A queue is a data structure following FIFO (First In First Out).
+what is linked list?=A linked list is a collection of nodes connected via pointers.
+what is hash map?=A HashMap stores data in key-value pairs for fast retrieval.
+what is recursion?=Recursion is when a function calls itself to solve a problem.
+what is loop?=A loop is used to repeat a block of code multiple times.
+what is if else?=If else is a conditional statement used to execute code based on a condition.
+what is switch?=Switch is a conditional statement used for multiple choices.
+what is function?=A function (or method) is a block of code that performs a specific task.
+what is object?=An object is an instance of a class that contains data and behavior.
+what is class?=A class is a blueprint or template from which objects are created.
+what is interface in java?=An interface is a reference type in Java that contains abstract methods.
+what is abstract class?=An abstract class is a class that cannot be instantiated and may contain abstract methods.
+what is constructor?=A constructor is a special method used to initialize objects of a class.
+what is inheritance?=Inheritance allows a class to acquire properties of another class.
+what is polymorphism?=Polymorphism allows objects to take many forms in object-oriented programming.
+what is encapsulation?=Encapsulation is wrapping data and methods together in a single unit.
+what is abstraction?=Abstraction is hiding internal details and showing only functionality.
+what is exception?=An exception is an event that occurs during program execution and disrupts normal flow.
+what is try catch?=Try-catch is used in Java to handle exceptions gracefully.
+what is finally?=Finally is a block that executes after try-catch, regardless of exception occurrence.
+what is multithreading?=Multithreading is the concurrent execution of two or more threads in a program.
+what is synchronization?=Synchronization is a technique to control access of multiple threads to shared resources.
+what is jvm?=JVM stands for Java Virtual Machine, which runs Java bytecode.
+what is jdk?=JDK stands for Java Development Kit, used to develop Java programs.
+what is jre?=JRE stands for Java Runtime Environment, used to run Java programs.
+what is sql?=SQL stands for Structured Query Language, used to manage databases.
+what is nosql?=NoSQL refers to non-relational databases designed for unstructured data.
+what is oracle?=Oracle is a relational database management system (RDBMS).
+what is mysql?=MySQL is an open-source relational database management system.
+what is postgresql?=PostgreSQL is an advanced open-source relational database.
+what is mongodb?=MongoDB is a NoSQL database using document-oriented storage.
+what is api?=API stands for Application Programming Interface, allowing communication between software.
+what is http?=HTTP stands for HyperText Transfer Protocol, used for communication on the web.
+what is https?=HTTPS is a secure version of HTTP using encryption.
+what is rest api?=REST API is an API that follows Representational State Transfer architecture.
+what is soap?=SOAP is a protocol for exchanging structured information in web services.
+what is git?=Git is a version control system for tracking code changes.
+what is github?=GitHub is a platform for hosting Git repositories and collaborating on projects.
+what is commit?=A commit is a saved change in Git.
+what is branch?=A branch is an independent line of development in Git.
+what is merge?=Merge is combining changes from one branch into another.
+what is pull request?=A pull request is a way to propose changes in GitHub.
+what is devops?=DevOps is a set of practices combining software development and IT operations.
+what is ci cd?=CI/CD stands for Continuous Integration and Continuous Deployment.
+what is docker?=Docker is a platform to create, deploy, and run applications using containers.
+what is kubernetes?=Kubernetes is a container orchestration system for automating application deployment.
+what is ansible?=Ansible is an automation tool for configuration management and deployment.
+what is terraform?=Terraform is an infrastructure-as-code tool for building cloud infrastructure.
+who is sundar pichai?=Sundar Pichai is the CEO of Alphabet Inc., Google's parent company.
+who is elon musk?=Elon Musk is the CEO of Tesla and SpaceX.
+who is jeff bezos?=Jeff Bezos is the founder of Amazon.
+who is larry page?=Larry Page is a co-founder of Google.
+who is sergey brin?=Sergey Brin is a co-founder of Google.
+who is tim cook?=Tim Cook is the CEO of Apple Inc.
+what is ai?=AI stands for Artificial Intelligence, enabling machines to think like humans.
+what is machine learning?=Machine Learning is a subset of AI that allows machines to learn from data.
+what is deep learning?=Deep Learning is a subset of ML using neural networks.
+what is natural language processing?=NLP is a field of AI focused on understanding and processing human language.
+what is data science?=Data Science is the study of data to extract insights using analysis and algorithms.
+what is big data?=Big Data refers to extremely large datasets analyzed computationally.
+what is iot?=IoT stands for Internet of Things, connecting devices over the internet.
+what is blockchain?=Blockchain is a decentralized ledger for secure transactions.
+what is bitcoin?=Bitcoin is a decentralized digital cryptocurrency.
+what is ethereum?=Ethereum is a decentralized platform that enables smart contracts.
+what is robotics?=Robotics is the branch of technology dealing with robots.
+what is virtual reality?=VR is a simulated experience replicating real or imaginary environments.
+what is augmented reality?=AR is an interactive experience overlaying digital information on real world.
+what is cloud computing?=Cloud computing delivers computing services over the internet.
+what is software engineering?=Software engineering is the application of engineering principles to software development.
+what is operating system?=An operating system manages computer hardware and software resources.
+what is compiler?=A compiler translates source code into machine code.
+what is interpreter?=An interpreter executes code line by line.
+what is network?=A network is a group of computers connected to share resources and data.
+what is router?=A router is a networking device that forwards data packets between networks.
+what is switch?=A switch is a networking device that connects devices within a network.
+what is firewall?=A firewall is a network security system that monitors and controls incoming and outgoing traffic.
+what is vpn?=VPN stands for Virtual Private Network, securing internet connection over public networks.
+who is alexander graham bell?=Alexander Graham Bell invented the telephone.
+who is johannes gutenberg?=Johannes Gutenberg invented the printing press.
+who is wright brothers?=The Wright brothers invented the first successful airplane.
+who is galileo galilei?=Galileo Galilei was an Italian astronomer and physicist, father of modern science.
+who is copernicus?=Nicolaus Copernicus proposed the heliocentric model of the solar system.
+who is louis pasteur?=Louis Pasteur was a French scientist known for pasteurization.
+who is alexander fleming?=Alexander Fleming discovered penicillin in 1928.
+who is isaac newton?=Isaac Newton formulated the laws of motion and universal gravitation.
+who is albert einstein?=Albert Einstein developed the theory of relativity.
+who is marie curie?=Marie Curie discovered radium and polonium and researched radioactivity.
+who is thomas edison?=Thomas Edison invented the electric light bulb.
+who is nikola tesla?=Nikola Tesla was an inventor known for AC electricity.
+what is olympics?=The Olympics is an international multi-sport event held every four years.
+what is football?=Football is a team sport played between two teams of eleven players.
+what is basketball?=Basketball is a team sport where two teams try to score points by throwing a ball into a hoop.
+what is cricket?=Cricket is a bat-and-ball game played between two teams of eleven players.
+what is tennis?=Tennis is a racket sport played individually or in doubles.
+what is hockey?=Hockey is a sport where teams use sticks to hit a ball into the opponent's goal.
+who won world cup 2019 cricket?=England won the 2019 ICC Cricket World Cup.
+who won fifa 2018?=France won the 2018 FIFA World Cup.
+who won olympics 2020?=USA won the most gold medals at Tokyo 2020 Olympics.
+who is sachin?=Sachin Tendulkar is a legendary Indian cricketer, known as the God of Cricket.
+who is ms dhoni?=MS Dhoni is the former Indian cricket team captain and great finisher.
+who is abd?=AB de Villiers is a former South African cricketer, known for his versatility and aggressive batting.
+who is rohit sharma?=Rohit Sharma is the Indian cricket team captain and an opening batsman.
+who is virender sehwag?=Virender Sehwag is a former Indian cricketer, known for his explosive batting.
+who is kapil dev?=Kapil Dev is a former Indian cricketer and World Cup-winning captain in 1983.
+who is sachin ramesh?=Sachin Ramesh Tendulkar, former Indian cricketer, legendary batsman.
+who is sunil gavaskar?=Sunil Gavaskar is a former Indian cricket player, one of the greatest opening batsmen.
+who is rahul dravid?=Rahul Dravid is a former Indian cricket player, nicknamed “The Wall” for his defensive skills.
+who is anil kumble?=Anil Kumble is a former Indian cricket player and leg-spinner.
+who is mitchell johnson?=Mitchell Johnson is a former Australian cricketer, known for fast bowling.
+who is james anderson?=James Anderson is an English fast bowler and the highest wicket-taker among fast bowlers.
+who is roger federer?=He is a Swiss professional tennis player, regarded as one of the greatest of all time.
+who is rafael nadal?=Rafael Nadal is a Spanish tennis player, known as the “King of Clay”.
+who is novak djokovic?=Novak Djokovic is a Serbian tennis player, multiple Grand Slam winner.
+who is serena williams?=Serena Williams is an American tennis player, one of the greatest female athletes.
+who is michael phelps?=Michael Phelps is an American swimmer, most decorated Olympian of all time.
+who is usain bolt?=Usain Bolt is a Jamaican sprinter, fastest man in the world.
+who is lionel messi?=Lionel Messi is an Argentine football player, considered one of the greatest of all time.
+who is cristiano ronaldo?=Cristiano Ronaldo is a Portuguese football player, known for scoring records.
+who is neymar?=Neymar is a Brazilian football player, famous for skill and speed.
+who is robert lewandowski?=Robert Lewandowski is a Polish football striker, known for goal-scoring.
+who is virat kohli?=Virat Kohli is an Indian cricket player and former captain, one of the best batsmen.
+what is delhi?=Delhi is the capital city of India.
+what is mumbai?=Mumbai is the financial capital of India.
+what is kolkata?=Kolkata is a major city in eastern India.
+what is chennai?=Chennai is a city in southern India, capital of Tamil Nadu.
+what is bangalore?=Bangalore, also known as Bengaluru, is the IT hub of India.
+what is hyderabad?=Hyderabad is a major city in southern India, famous for technology and biryani.
+what is kerala?=Kerala is a state in southern India, famous for backwaters and culture.
+what is rajasthan?=Rajasthan is a state in northern India, known for deserts and forts.
+what is punjab?=Punjab is a state in northern India, known for agriculture and culture.
+what is gujarat?=Gujarat is a state in western India, famous for Gir lions and industrial cities.
+who is ashoka?=Ashoka was an Indian emperor of the Maurya Dynasty who ruled almost all of the Indian subcontinent.
+who is akbar?=Akbar was a Mughal emperor known for his policies of religious tolerance.
+who is jahangir?=Jahangir was a Mughal emperor, son of Akbar, famous for art and architecture.
+who is shah jahan?=Shah Jahan was a Mughal emperor, builder of the Taj Mahal.
+who is aurangzeb?=Aurangzeb was a Mughal emperor known for expansion and orthodox policies.
+who is mahatma gandhi?=Mahatma Gandhi was the leader of Indian independence movement using non-violence.
+who is jawaharlal nehru?=Jawaharlal Nehru was the first Prime Minister of India.
+who is indira gandhi?=Indira Gandhi was the first female Prime Minister of India.
+who is rajiv gandhi?=Rajiv Gandhi was a former Prime Minister of India.
+who is abraham lincoln?=Abraham Lincoln was the 16th President of the USA, known for ending slavery.
+who is george washington?=George Washington was the first President of the United States.
+who is thomas jefferson?=Thomas Jefferson was the third President of the USA and principal author of the Declaration of Independence.
+who is napoleon bonaparte?=Napoleon Bonaparte was a French military leader and emperor.
+who is alexander the great?=Alexander the Great was a Macedonian ruler who created a large empire in ancient times.
+who is julius caesar?=Julius Caesar was a Roman general and dictator.
+who is cleopatra?=Cleopatra was the last active ruler of the Ptolemaic Kingdom of Egypt.
+who is queen elizabeth?=Queen Elizabeth II was the Queen of the United Kingdom from 1952 to 2022.
+who is martin luther king?=Martin Luther King Jr. was an American civil rights leader.
+who is nelson mandela?=Nelson Mandela was a South African anti-apartheid revolutionary and president.
+who is charles darwin?=Charles Darwin developed the theory of evolution by natural selection.
+who is galileo galilei?=Galileo Galilei was an Italian astronomer and physicist, father of modern science.
+who is copernicus?=Nicolaus Copernicus proposed the heliocentric model of the solar system.
+who is louis pasteur?=Louis Pasteur was a French scientist known for pasteurization and vaccines.
+who is alexander fleming?=Alexander Fleming discovered penicillin in 1928.
+who is isaac newton?=Isaac Newton formulated the laws of motion and universal gravitation.
+who is albert einstein?=Albert Einstein developed the theory of relativity.
+who is marie curie?=Marie Curie discovered radium and polonium and researched radioactivity.
+who is thomas edison?=Thomas Edison invented the electric light bulb.
+who is nikola tesla?=Nikola Tesla was an inventor known for AC electricity.
+what is mathematics?=Mathematics is the study of numbers, quantities, shapes, and patterns.
+what is algebra?=Algebra is a branch of mathematics dealing with symbols and equations.
+what is geometry?=Geometry is the study of shapes, sizes, and properties of space.
+what is trigonometry?=Trigonometry is the study of triangles and relationships between angles and sides.
+what is calculus?=Calculus is the branch of mathematics dealing with rates of change and integrals.
+what is statistics?=Statistics is the study of data collection, analysis, interpretation, and presentation.
+what is probability?=Probability measures the likelihood of an event occurring.
+what is permutation?=Permutation is an arrangement of objects in a specific order.
+what is combination?=Combination is a selection of objects without regard to order.
+what is factor?=A factor is a number that divides another number exactly.
+what is multiple?=A multiple is a number obtained by multiplying a given number by an integer.
+what is square?=Square of a number is that number multiplied by itself.
+what is cube?=Cube of a number is that number multiplied by itself twice.
+what is sqrt?=Square root of a number is a value that, when multiplied by itself, gives the number.
+what is pi?=Pi is a mathematical constant approximately equal to 3.14159.
+what is e?=e is a mathematical constant approximately equal to 2.718, the base of natural logarithms.
+what is fibonacci sequence?=Fibonacci sequence is a series where each number is the sum of the two preceding numbers.
+what is prime number?=A prime number is a number greater than 1 that has no positive divisors other than 1 and itself.
+what is even number?=An even number is divisible by 2.
+what is odd number?=An odd number is not divisible by 2.
+what is binary number?=A binary number uses base 2, consisting of only 0 and 1.
+what is decimal number?=A decimal number uses base 10.
+what is hexadecimal number?=A hexadecimal number uses base 16, digits 0-9 and letters A-F.
+what is octal number?=An octal number uses base 8.
+what is computer?=A computer is an electronic device for storing, processing, and displaying data.
+what is internet?=The internet is a global network connecting millions of devices for communication and information.
+what is website?=A website is a collection of web pages accessible via the internet.
+what is browser?=A browser is software used to access websites on the internet.
+what is search engine?=A search engine is a tool used to search for information on the internet.
+what is email?=Email is a system for sending electronic messages over the internet.
+what is cloud storage?=Cloud storage is storing data on remote servers accessed via the internet.
+what is ai?=AI stands for Artificial Intelligence, enabling machines to think like humans.
+what is machine learning?=Machine Learning is a subset of AI that allows machines to learn from data.
+what is deep learning?=Deep Learning is a subset of ML using neural networks.
+what is nlp?=NLP stands for Natural Language Processing, a field in AI focused on understanding language.
+what is robotics?=Robotics is the branch of technology that deals with designing, building, and operating robots.
+what is vr?=VR stands for Virtual Reality, creating a simulated environment for users.
+what is ar?=AR stands for Augmented Reality, overlaying digital content onto the real world.
+what is cryptocurrency?=Cryptocurrency is digital money using blockchain technology.
+what is bitcoin?=Bitcoin is a decentralized cryptocurrency created in 2009.
+what is ethereum?=Ethereum is a decentralized platform that enables smart contracts.
+what is cloud computing?=Cloud computing provides computing services over the internet.
+what is iot?=IoT stands for Internet of Things, connecting devices and sensors online.
+who is elon musk?=Elon Musk is the CEO of Tesla and SpaceX.
+who is jeff bezos?=Jeff Bezos is the founder of Amazon.
+who is bill gates?=Bill Gates is the co-founder of Microsoft.
+who is steve jobs?=Steve Jobs was the co-founder of Apple and a pioneer in personal computing.
+who is mark zuckerberg?=Mark Zuckerberg is the co-founder and CEO of Facebook.
+who is sundar pichai?=Sundar Pichai is the CEO of Alphabet Inc., Google's parent company.
+who is tim cook?=Tim Cook is the CEO of Apple Inc.
+reverse a string=Java program to reverse a string:
+String str = "Hello";
+String reversed = new StringBuilder(str).reverse().toString();
+System.out.println(reversed);
+
+check palindrome=Java program to check if a string is palindrome:
+String str = "madam";
+String reversed = new StringBuilder(str).reverse().toString();
+if(str.equals(reversed)) System.out.println("Palindrome"); else System.out.println("Not Palindrome");
+
+factorial of number=Java program to calculate factorial:
+int n = 5;
+int fact = 1;
+for(int i=1;i<=n;i++){ fact *= i; }
+System.out.println(fact);
+
+fibonacci series=Java program to print Fibonacci series:
+int n = 10, a = 0, b = 1;
+for(int i=0;i<n;i++){ System.out.print(a + " "); int c = a+b; a=b; b=c; }
+
+bubble sort=Java program to sort array using Bubble Sort:
+int arr[] = {5,2,8,1,3};
+for(int i=0;i<arr.length-1;i++){
+  for(int j=0;j<arr.length-1-i;j++){
+    if(arr[j]>arr[j+1]){
+      int temp=arr[j]; arr[j]=arr[j+1]; arr[j+1]=temp;
+    }
+  }
+}
+System.out.println(Arrays.toString(arr));
+
+selection sort=Java program to sort array using Selection Sort:
+int arr[] = {64,25,12,22,11};
+for (int i = 0; i < arr.length-1; i++) {
+  int min_idx = i;
+  for (int j = i+1; j < arr.length; j++)
+    if (arr[j] < arr[min_idx]) min_idx = j;
+  int temp = arr[min_idx]; arr[min_idx] = arr[i]; arr[i] = temp;
+}
+System.out.println(Arrays.toString(arr));
+
+linear search=Java program to perform linear search:
+int arr[] = {2,4,6,8,10};
+int key = 6;
+for(int i=0;i<arr.length;i++){
+  if(arr[i]==key){ System.out.println("Found at index "+i); break; }
+}
+
+binary search=Java program to perform binary search:
+int arr[] = {1,3,5,7,9};
+int key = 7;
+int left = 0, right = arr.length-1;
+while(left<=right){
+  int mid = left + (right-left)/2;
+  if(arr[mid]==key){ System.out.println("Found at index "+mid); break; }
+  else if(arr[mid]<key) left = mid+1;
+  else right = mid-1;
+}
+
+check leap year=Java program to check leap year:
+int year = 2024;
+if((year%4==0 && year%100!=0) || (year%400==0)) System.out.println("Leap Year");
+else System.out.println("Not Leap Year");
+
+reverse number=Java program to reverse a number:
+int num = 12345, rev = 0;
+while(num!=0){ rev = rev*10 + num%10; num/=10; }
+System.out.println(rev);
+
+sum of digits=Java program to sum digits of a number:
+int num = 1234, sum = 0;
+while(num!=0){ sum += num%10; num/=10; }
+System.out.println(sum);
+
+armstrong number=Java program to check Armstrong number:
+int num = 153, sum = 0, temp=num;
+while(temp!=0){ int r=temp%10; sum += r*r*r; temp/=10; }
+if(sum==num) System.out.println("Armstrong"); else System.out.println("Not Armstrong");
+
+prime number check=Java program to check prime number:
+int n=29, flag=0;
+for(int i=2;i<=n/2;i++){ if(n%i==0){ flag=1; break; } }
+if(flag==0) System.out.println("Prime"); else System.out.println("Not Prime");
+
+gcd of two numbers=Java program to find GCD:
+int a=36,b=60;
+while(b!=0){ int temp=b; b=a%b; a=temp; }
+System.out.println("GCD="+a);
+
+lcm of two numbers=Java program to find LCM:
+int a=12,b=18;
+int lcm = (a*b)/gcd(a,b);
+System.out.println("LCM="+lcm);
+// use gcd() from previous code
+
+sum of n natural numbers=Java program to sum n natural numbers:
+int n=100;
+int sum = n*(n+1)/2;
+System.out.println(sum);
+
+swap two numbers=Java program to swap two numbers:
+int a=5,b=10; int temp=a; a=b; b=temp;
+System.out.println(a+" "+b);
+
+palindrome number=Java program to check palindrome number:
+int num = 121, rev = 0, temp=num;
+while(temp!=0){ rev = rev*10 + temp%10; temp/=10; }
+if(num==rev) System.out.println("Palindrome"); else System.out.println("Not Palindrome");
+
+pattern 1=Java program to print pattern:
+for(int i=1;i<=5;i++){
+  for(int j=1;j<=i;j++) System.out.print("*");
+  System.out.println();
+}
+
+pattern 2=Java program to print reverse pattern:
+for(int i=5;i>=1;i--){
+  for(int j=1;j<=i;j++) System.out.print("*");
+  System.out.println();
+}
+
+check even odd=Java program to check even or odd:
+int num = 7;
+if(num%2==0) System.out.println("Even"); else System.out.println("Odd");
+
+calculator=Simple Java calculator program:
+int a=5,b=3; char op='+';
+switch(op){ case '+': System.out.println(a+b); break; case '-': System.out.println(a-b); break;
+case '*': System.out.println(a*b); break; case '/': System.out.println(a/b); break; }
+
+generate random number=Java program to generate random number:
+int rand = (int)(Math.random()*100);
+System.out.println(rand);
+
+ascii value=Java program to get ASCII value:
+char c='A';
+int ascii = (int)c;
+System.out.println(ascii);
+
+count vowels=Java program to count vowels in string:
+String str="Hello World"; int count=0;
+for(int i=0;i<str.length();i++){
+  char ch = Character.toLowerCase(str.charAt(i));
+  if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u') count++;
+}
+System.out.println(count);
+
+convert lowercase to uppercase=Java program to convert:
+String str="hello";
+System.out.println(str.toUpperCase());
+
+convert uppercase to lowercase=Java program to convert:
+String str="HELLO";
+System.out.println(str.toLowerCase());
+
+swap string without temp=Java program to swap strings:
+String a="Hello", b="World";
+a=a+b; b=a.substring(0,a.length()-b.length()); a=a.substring(b.length());
+System.out.println(a+" "+b);
+
+sum array elements=Java program to sum array elements:
+int arr[]={1,2,3,4,5}, sum=0;
+for(int n:arr) sum+=n;
+System.out.println(sum);
+
+find largest in array=Java program to find largest number:
+int arr[]={10,5,20,15}, max=arr[0];
+for(int n:arr) if(n>max) max=n;
+System.out.println(max);
+
+find smallest in array=Java program to find smallest number:
+int arr[]={10,5,20,15}, min=arr[0];
+for(int n:arr) if(n<min) min=n;
+System.out.println(min);
+
+2D array sum=Java program to sum 2D array elements:
+int arr[][]={{1,2},{3,4}}, sum=0;
+for(int i=0;i<2;i++) for(int j=0;j<2;j++) sum+=arr[i][j];
+System.out.println(sum);
+
+transpose of matrix=Java program to transpose matrix:
+int arr[][]={{1,2},{3,4}}, t[][]=new int[2][2];
+for(int i=0;i<2;i++) for(int j=0;j<2;j++) t[j][i]=arr[i][j];
+for(int i=0;i<2;i++){ for(int j=0;j<2;j++) System.out.print(t[i][j]+" "); System.out.println(); }
+
+max in 2D array=Java program to find max in 2D array:
+int arr[][]={{1,2},{3,4}}, max=arr[0][0];
+for(int i=0;i<2;i++) for(int j=0;j<2;j++) if(arr[i][j]>max) max=arr[i][j];
+System.out.println(max);
+
+read file=Java program to read text file:
+BufferedReader br = new BufferedReader(new FileReader("file.txt"));
+String line;
+while((line=br.readLine())!=null) System.out.println(line);
+br.close();
+
+write file=Java program to write text file:
+BufferedWriter bw = new BufferedWriter(new FileWriter("file.txt"));
+bw.write("Hello World");
+bw.close();
+
+exception handling=Java program example for try-catch:
+try{ int a=5/0; } catch(ArithmeticException e){ System.out.println("Cannot divide by zero"); }
+
+threads=Java program to create thread:
+class MyThread extends Thread{ public void run(){ System.out.println("Thread running"); } }
+MyThread t=new MyThread(); t.start();
+
+synchronized method=Java synchronized example:
+class Counter{ int count=0; synchronized void increment(){ count++; } }
+
+simple class object=Java program example:
+class Person{ String name; int age; Person(String n,int a){ name=n; age=a; } }
+Person p=new Person("Akash",21);
+
+array list example=Java program example:
+ArrayList<String> list=new ArrayList<>();
+list.add("Java"); list.add("Python"); System.out.println(list);
+
+hash map example=Java program example:
+HashMap<String,Integer> map=new HashMap<>();
+map.put("Akash",21); map.put("Ravi",22); System.out.println(map);
+
+
+
+
+what is my friend name?=my friend name is vignesh
+how many days in a week?=7 days
+who ms dhoni?=he is a player
