@@ -10,10 +10,7 @@ public class AIAssist {
        
          Scanner sc = new Scanner(System.in);
         BotEngine bot = new BotEngine();
-        //System.out.println("Working Directory: " + System.getProperty("user.dir"));
-
-
-        System.out.println("Welcome! I am Mini AI 🤖");
+              System.out.println("Welcome! I am Mini AI 🤖");
         System.out.println("Type 'help' to know my commands!");
 
         while (true) {

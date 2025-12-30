@@ -15,11 +15,9 @@ public class BotEngine {
 
     public String getResponse(String input) {
 
-        // Check built-in responses first
         String predefined = ResponseLibrary.getPredefinedResponse(input);
         if (predefined != null) return predefined;
 
-        // Task manager operations
         if (input.startsWith("add task ")) {
             String task = input.replace("add task ", "").trim();
             taskManager.addTask(task);
@@ -39,7 +37,6 @@ public class BotEngine {
             }
         }
 
-        // Date and Time
         if (input.contains("time")) {
             return LocalDateTime.now().format(DateTimeFormatter.ofPattern("hh:mm a"));
         }
@@ -47,11 +44,9 @@ public class BotEngine {
             return LocalDateTime.now().format(DateTimeFormatter.ofPattern("dd/MM/yyyy"));
         }
 
-        // Learned memory responses
         String memoryResponse = memory.getAnswer(input);
         if (memoryResponse != null) return memoryResponse;
 
-        // If AI doesn't know
         return learnNewResponse(input);
     }
 
